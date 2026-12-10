@@ -1,0 +1,83 @@
+/* ESTILOS GENERALES */
+body {
+font-family: Arial, sans-serif;
+background-color: #f0f4f8;
+color: #333333;
+margin: 20px;
+}
+/* ENCABEZADO */
+header {
+background-color: #d9eaf7;
+padding: 20px;
+text-align: center;
+}
+/* TITULOS */
+
+h1 {
+color: darkblue;
+text-align: center;
+}
+h2 {
+color: #256090;
+}
+h3 {
+color: #444444;
+}
+/* PARRAFOS */
+p {
+font-size: 16px;
+line-height: 1.5;
+}
+/* SECCIONES */
+section {
+background-color: white;
+padding: 20px;
+margin: 20px 0;
+border-radius: 8px;
+}
+/* LISTAS */
+li {
+margin: 8px 0;
+}
+/* IMAGENES */
+img {
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+}
+/* TABLA */
+table {
+width: 80%;
+border-collapse: collapse;
+margin: 20px auto;
+}
+th, td {
+border: 1px solid black;
+padding: 10px;
+text-align: center;
+}
+th {
+background-color: lightblue;
+}
+/* ENLACES */
+a {
+color: darkblue;
+text-decoration: none;
+}
+a:hover {
+
+color: red;
+text-decoration: underline;
+}
+/* CLASE PERSONALIZADA */
+.destacado {
+background-color: #fff2cc;
+padding: 10px;
+border-left: 4px solid orange;
+}
+/* PIE DE PAGINA */
+footer {
+background-color: #d9eaf7;
+padding: 15px;
+text-align: center;
+}
