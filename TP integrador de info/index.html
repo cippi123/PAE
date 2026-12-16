@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mi biblioteca: beneficios de la lectura y registro de libros leídos.">
+  <title>Mi biblioteca – Libros que leemos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado" id="inicio">
+    <div class="marca"><span class="icono-libro" aria-hidden="true">📖</span><span>Mi biblioteca</span></div>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#recomendaciones">Recomendaciones</a>
+      <a href="#datos">Datos</a>
+      <a href="#interaccion">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portada" aria-labelledby="titulo-principal">
+      <div class="portada-texto">
+        <p class="sobrelinea">UN MUNDO EN CADA PÁGINA</p>
+        <h1 id="titulo-principal">Libros que leemos</h1>
+        <p class="frase">La lectura abre puertas, despierta ideas y nos hace crecer.</p>
+      </div>
+      <img src="libros.png" alt="Libros apilados junto a una taza en un espacio de lectura">
+    </section>
+
+    <div class="contenido">
+      <section class="beneficios panel" id="beneficios">
+        <h2>¿Por qué es importante leer?</h2>
+        <p>La lectura nos ayuda a aprender, imaginar y mejorar nuestra concentración. También amplía nuestro vocabulario, fortalece la comprensión y nos permite conocer nuevas ideas, culturas y formas de ver el mundo.</p>
+        <p>Además, leer puede ser una actividad entretenida y relajante. Cada libro ofrece la oportunidad de descubrir algo nuevo.</p>
+      </section>
+
+      <section class="recomendaciones panel" id="recomendaciones">
+        <h2>3 recomendaciones para desarrollar el hábito de lectura</h2>
+        <ol>
+          <li>Dedica al menos 15 minutos al día para leer.</li>
+          <li>Elige temas que te interesen, como aventuras, misterio o ciencia.</li>
+          <li>Busca un lugar cómodo y tranquilo, sin distracciones.</li>
+        </ol>
+      </section>
+
+      <section class="datos panel" id="datos">
+        <h2>Nuestros datos de lectura</h2>
+        <p>Esta tabla muestra un ejemplo de los libros leídos durante un mes.</p>
+        <div class="tabla-contenedor">
+          <table>
+            <caption>Libros leídos por género literario</caption>
+            <thead>
+              <tr><th scope="col">Género literario</th><th scope="col">Libros leídos</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Ficción</td><td>4</td></tr>
+              <tr><td>Ciencia ficción</td><td>2</td></tr>
+              <tr><td>Aventura</td><td>3</td></tr>
+              <tr><td>Misterio</td><td>1</td></tr>
+              <tr><td>Poesía</td><td>2</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><th scope="row">Total</th><td>12</td></tr>
+              <tr><th scope="row">Promedio</th><td>2,40</td></tr>
+            </tfoot>
+          </table>
+        </div>
+        <!-- Reemplazá el enlace de ejemplo por el enlace real de Google Drive. -->
+        <a class="enlace-drive" href="PEGAR_AQUI_EL_ENLACE_DE_GOOGLE_DRIVE" target="_blank" rel="noopener noreferrer">Consultar la hoja de cálculo en Google Drive</a>
+      </section>
+
+      <section class="interaccion panel" id="interaccion">
+        <h2>¿Cuántos libros leíste este mes?</h2>
+        <p>Ingresá la cantidad de libros que terminaste durante el último mes.</p>
+        <form id="formulario-lectura" novalidate>
+          <label for="cantidad-libros">Cantidad de libros</label>
+          <input id="cantidad-libros" name="cantidad-libros" type="number" min="0" step="1" placeholder="Ingresá un número" required>
+          <button type="submit">Ver mensaje</button>
+        </form>
+        <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Trabajo práctico integrador · Mi biblioteca</p>
+    <p>Nombre y apellido: <strong>Valentín Cippitelli</strong> · Curso: <strong>3° Año</strong></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+MI BIBLIOTECA – INSTRUCCIONES
+
+Contenido de la carpeta:
+- index.html: estructura de la página.
+- estilos.css: diseño visual externo.
+- script.js: interacción y validación.
+- libros.png: imagen utilizada en la página.
+- biblioteca.xlsx: tabla, fórmulas de total y promedio, y gráfico de columnas.
+
+ANTES DE ENTREGAR:
+1. Abrí index.html y reemplazá el texto de nombre y curso del pie de página.
+2. Subí biblioteca.xlsx a Google Drive.
+3. En Drive, compartí el archivo con permiso "Lector" y copiá el enlace.
+4. En index.html, reemplazá PEGAR_AQUI_EL_ENLACE_DE_GOOGLE_DRIVE por ese enlace, conservando las comillas.
+5. Abrí index.html en un navegador y probá el formulario.
+6. Entregá la carpeta TP (o el ZIP) en el repositorio PAE según las indicaciones de tu docente.
+
+Los datos incluidos son un ejemplo coherente: Ficción 4, Ciencia ficción 2, Aventura 3, Misterio 1 y Poesía 2. Total: 12; promedio: 2,40.
